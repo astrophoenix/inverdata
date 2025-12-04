@@ -1,0 +1,14 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+  <div class="module">
+    <h2>Cargar Archivo Excel</h2>
+    <form method="POST" enctype="multipart/form-data">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit" class="button">Subir Archivo</button>
+    </form>
+    <br>
+    <a href="{% url 'admin:core_valorperiodoindicadorentidad_changelist' %}">← Volver</a>
+  </div>
+{% endblock %}

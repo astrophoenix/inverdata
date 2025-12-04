@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+
+# Media and static files (opcional según tu proyecto)
+media/
+staticfiles/
+
+# Migrations (solo archivos generados, no carpetas)
+*/migrations/*
+!*/migrations/__init__.py
+apps/core/migrations/*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# MyPy
+.mypy_cache/
+
+# PyTest / Coverage
+.coverage
+htmlcov/
+pytest_cache/
+
+# MacOS
+.DS_Store
+
+# Backup files
+*.bak
+*.swp
+*.swo

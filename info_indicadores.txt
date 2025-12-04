@@ -1,0 +1,189 @@
+Los indicadores de la entidad con su fórmula y valor son:
+1. SUFICIENCIA PATRIMONIAL = ( PATRIMONIO + RESULTADOS ) / ACTIVOS INMOVILIZADOS = 48,21%
+2. ESTRUCTURA Y CALIDAD DE ACTIVOS = ACTIVOS PRODUCTIVOS / TOTAL ACTIVOS = 76,38%
+3. INDICES DE MOROSIDAD = MOROSIDAD DE LA CARTERA TOTAL = 3,94%
+4. COBERTURA DE LA CARTERA PROBLEMÁTICA	= 124,33% es Cobertura de Provisiones
+5. RENTABILIDAD ROE= RESULTADOS DEL EJERCICIO / PATRIMONIO PROMEDIO = 5,79%
+6. INTERMEDIACION FINANCIERA = CARTERA BRUTA / (DEPOSITOS A LA VISTA + DEPOSITOS A PLAZO) = 75,02%
+7. LIQUIDEZ = FONDOS DISPONIBLES / TOTAL DEPOSITOS A CORTO PLAZO = 32,56%
+8. INDICE DE CAPITALIZACION NETO: FK / FI = 7,05%
+
+
+1. SUFICIENCIA PATRIMONIAL
+Nombre o Fórmula: ( PATRIMONIO + RESULTADOS ) / ACTIVOS INMOVILIZADOS
+Descripción: Este indicador mide si la cooperativa tiene suficiente capital para soportar pérdidas sin comprometer su estabilidad.
+Umbrales: 
+✅ Mayor al 100% indica una cooperativa sólida y bien capitalizada.
+🌟 Si supera el 150%-200%, muestra una gran estabilidad financiera.
+⚠️ Menor al 50% es una señal de alerta 🚩 porque podría tener problemas para absorber riesgos inesperados.
+
+2. ESTRUCTURA Y CALIDAD DE ACTIVOS
+Nombre o Fórmula: ACTIVOS PRODUCTIVOS / TOTAL ACTIVOS
+Descripción: Analiza qué tan productivos y sólidos son los activos de la cooperativa.
+Umbrales:
+✅ Activos productivos/total activos > 90% es ideal, porque refleja que la mayor parte de los recursos están generando ingresos.
+⚠️ Entre 80% y 90% es aceptable, pero puede requerir ajustes.
+🚩 Menor al 80% indica que muchos recursos están inmovilizados o improductivos.
+
+3. INDICES DE MOROSIDAD
+Nombre o Fórmula: MOROSIDAD DE LA CARTERA TOTAL
+Descripción: Muestra el porcentaje de créditos que no están siendo pagados a tiempo.
+Umbrales: 
+✅ Menor al 5% es saludable y refleja buena gestión de cartera.
+⚠️ Entre 5% y 8% podría ser un área de atención.
+🚩 Mayor al 8% indica problemas significativos en la recuperación de créditos.
+
+4. COBERTURA DE LA CARTERA PROBLEMÁTICA
+Nombre o Fórmula: COBERTURA DE LA CARTERA PROBLEMÁTICA
+Descripción : Mide si la cooperativa tiene suficientes reservas para cubrir posibles pérdidas en la cartera de créditos.
+Umbrales:
+✅ Mayor al 100% garantiza que está preparada para absorber los riesgos de créditos impagos.
+⚠️ Entre 80% y 100% puede ser manejable, pero hay un pequeño margen de riesgo.
+🚩 Menor al 80% significa que la cooperativa está mal preparada ante un incremento de morosidad.
+
+5. RENTABILIDAD ROE 💼
+Nombre o Fórmula: ROE
+Descripción: Mide la rentabilidad generada sobre el capital aportado por los socios.
+Umbrales:
+✅ Mayor al 6%-8% es un buen rendimiento para una cooperativa.
+⚠️ Entre 3% y 6% es moderado, pero aceptable si otros indicadores son positivos.
+🚩 Menor al 3% o negativo indica que la cooperativa no está utilizando bien el capital.
+
+6. INTERMEDIACION FINANCIERA 💸
+Nombre o Fórmula: CARTERA BRUTA / (DEPOSITOS A LA VISTA + DEPOSITOS A PLAZO)
+Descripción: Refleja la confianza de los socios y depositantes en la cooperativa.
+Umbrales:
+✅ Mayor al 10% anual indica que la cooperativa está atrayendo más recursos y tiene buena reputación.
+⚠️ Entre 5% y 10% puede ser normal, pero debe monitorearse.
+🚩 Menor al 5% o decreciente es una alerta de que podría haber pérdida de confianza.
+
+7 LIQUIDEZ
+Nombre o Fórmula: FONDOS DISPONIBLES / TOTAL DEPOSITOS A CORTO PLAZO
+Descripción: Evalúa si la cooperativa tiene recursos suficientes para cumplir con sus obligaciones a corto plazo.
+Umbrales:
+✅ Mayor al 40% es lo ideal para garantizar solvencia.
+⚠️ Entre 20% y 40% es aceptable, pero debe monitorearse.
+🚩 Menor al 20% representa un alto riesgo de incumplimiento en el corto plazo.
+
+8 INDICE DE CAPITALIZACION NETO: FK / FI
+Nombre o Fórmula: INDICE DE CAPITALIZACION NETO: FK / FI
+Descripción: El Índice de Capitalización Neto (ICN) mide la capacidad de la cooperativa para autofinanciar su crecimiento con recursos propios en lugar de depender de deuda o aportes externos.
+Umbrales:
+✅ Mayor al 10%: Indica una cooperativa con buena capitalización, capaz de sostener su crecimiento sin depender demasiado de financiamiento externo.
+⚠️ Entre 5% y 10%: Es aceptable, pero puede significar que la cooperativa necesita mejorar su capacidad de generación de capital.
+🚩 Menor al 5%: Puede ser una señal de alerta, ya que indica poca capacidad para fortalecer su patrimonio y expandirse sin endeudarse.
+
+
+{
+  valoresPorEntidad(entidadId: 1, mes:2, anio:2025, paraAnalisis:true) {
+    id
+    valor
+    entidadFinanciera {
+      nombre
+    }
+    indicadorFinanciero {
+      id
+      nombre
+      formula
+      paraAnalisis
+    }
+  }
+
+
+Contexto: Eres un ingeniero de software, que se le ha entregado la siguiente información:
+* Tienes una lista de indicadores con sus umbrales:
+1. SUFICIENCIA PATRIMONIAL
+Nombre o Fórmula: ( PATRIMONIO + RESULTADOS ) / ACTIVOS INMOVILIZADOS
+Descripción: Este indicador mide si la cooperativa tiene suficiente capital para soportar pérdidas sin comprometer su estabilidad.
+Umbrales: 
+✅ Mayor al 100% indica una cooperativa sólida y bien capitalizada.
+🌟 Si supera el 150%-200%, muestra una gran estabilidad financiera.
+⚠️ Menor al 50% es una señal de alerta 🚩 porque podría tener problemas para absorber riesgos inesperados.
+
+2. ESTRUCTURA Y CALIDAD DE ACTIVOS
+Nombre o Fórmula: ACTIVOS PRODUCTIVOS / TOTAL ACTIVOS
+Descripción: Analiza qué tan productivos y sólidos son los activos de la cooperativa.
+Umbrales:
+✅ Activos productivos/total activos > 90% es ideal, porque refleja que la mayor parte de los recursos están generando ingresos.
+⚠️ Entre 80% y 90% es aceptable, pero puede requerir ajustes.
+🚩 Menor al 80% indica que muchos recursos están inmovilizados o improductivos.
+
+3. INDICES DE MOROSIDAD
+Nombre o Fórmula: MOROSIDAD DE LA CARTERA TOTAL
+Descripción: Muestra el porcentaje de créditos que no están siendo pagados a tiempo.
+Umbrales: 
+✅ Menor al 5% es saludable y refleja buena gestión de cartera.
+⚠️ Entre 5% y 8% podría ser un área de atención.
+🚩 Mayor al 8% indica problemas significativos en la recuperación de créditos.
+
+4. COBERTURA DE LA CARTERA PROBLEMÁTICA
+Nombre o Fórmula: COBERTURA DE LA CARTERA PROBLEMÁTICA
+Descripción : Mide si la cooperativa tiene suficientes reservas para cubrir posibles pérdidas en la cartera de créditos.
+Umbrales:
+✅ Mayor al 100% garantiza que está preparada para absorber los riesgos de créditos impagos.
+⚠️ Entre 80% y 100% puede ser manejable, pero hay un pequeño margen de riesgo.
+🚩 Menor al 80% significa que la cooperativa está mal preparada ante un incremento de morosidad.
+
+5. RENTABILIDAD ROE 💼
+Nombre o Fórmula: ROE
+Descripción: Mide la rentabilidad generada sobre el capital aportado por los socios.
+Umbrales:
+✅ Mayor al 6%-8% es un buen rendimiento para una cooperativa.
+⚠️ Entre 3% y 6% es moderado, pero aceptable si otros indicadores son positivos.
+🚩 Menor al 3% o negativo indica que la cooperativa no está utilizando bien el capital.
+
+6. INTERMEDIACION FINANCIERA 💸
+Nombre o Fórmula: CARTERA BRUTA / (DEPOSITOS A LA VISTA + DEPOSITOS A PLAZO)
+Descripción: Refleja la confianza de los socios y depositantes en la cooperativa.
+Umbrales:
+✅ Mayor al 10% anual indica que la cooperativa está atrayendo más recursos y tiene buena reputación.
+⚠️ Entre 5% y 10% puede ser normal, pero debe monitorearse.
+🚩 Menor al 5% o decreciente es una alerta de que podría haber pérdida de confianza.
+
+7 LIQUIDEZ
+Nombre o Fórmula: FONDOS DISPONIBLES / TOTAL DEPOSITOS A CORTO PLAZO
+Descripción: Evalúa si la cooperativa tiene recursos suficientes para cumplir con sus obligaciones a corto plazo.
+Umbrales:
+✅ Mayor al 40% es lo ideal para garantizar solvencia.
+⚠️ Entre 20% y 40% es aceptable, pero debe monitorearse.
+🚩 Menor al 20% representa un alto riesgo de incumplimiento en el corto plazo.
+
+8 INDICE DE CAPITALIZACION NETO: FK / FI
+Nombre o Fórmula: INDICE DE CAPITALIZACION NETO: FK / FI
+Descripción: El Índice de Capitalización Neto (ICN) mide la capacidad de la cooperativa para autofinanciar su crecimiento con recursos propios en lugar de depender de deuda o aportes externos.
+Umbrales:
+✅ Mayor al 10%: Indica una cooperativa con buena capitalización, capaz de sostener su crecimiento sin depender demasiado de financiamiento externo.
+⚠️ Entre 5% y 10%: Es aceptable, pero puede significar que la cooperativa necesita mejorar su capacidad de generación de capital.
+🚩 Menor al 5%: Puede ser una señal de alerta, ya que indica poca capacidad para fortalecer su patrimonio y expandirse sin endeudarse.
+
+* Tienes una clase:
+    class UmbralIndicador(models.Model):
+
+        # estado de umbral
+        BAJO_RIEGO = 'B'
+        MEDIO_RIESGO = 'M'
+        ALTO_RIESGO = 'A'
+
+        ESTADOS_CHOICES = {
+            (BAJO_RIEGO, 'Confiable'),
+            (MEDIO_RIESGO, 'Moderado'),
+            (ALTO_RIESGO, 'Riesgoso'),
+        }
+
+        indicador = models.ForeignKey(IndicadorFinanciero, on_delete=models.CASCADE, related_name="umbrales")
+        limite_inferior = models.DecimalField(max_digits=10, decimal_places=2)
+        limite_superior = models.DecimalField(max_digits=10, decimal_places=2, null=True, blank=True)
+        estado = models.CharField(max_length=8, choices=ESTADOS_CHOICES, default=BAJO_RIEGO)
+        descripcion = models.TextField()
+
+        creado_en = models.DateTimeField(auto_now=True)
+        actualizado_en = models.DateTimeField(auto_now=True)
+
+        def __str__(self):
+            if self.limite_superior:
+                return f"{self.indicador.nombre}: {self.limite_inferior}% - {self.limite_superior}%"
+            return f"{self.indicador.nombre}: Mayor a {self.limite_inferior}%"
+
+
+Tarea: Crea un script en django-python que registre los "Umbrales" para cada indicador el cual tienes que buscar
+por su "Nombre o Fórmula" y luego registrar sus umbrales

@@ -1,0 +1,232 @@
+{
+  "indicadores": {
+    "C1": {
+      "nombre": "SUFICIENCIA PATRIMONIAL",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "C2": {
+      "nombre": "INDICE DE CAPITALIZACION NETO: FK / FI",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "C3": {
+      "nombre": "RIESGO DE CARTERA DESCUBIERTA",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "C4": {
+      "nombre": "EXPOSICIÓN A CARTERA IMPRODUCTIVA",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "A1": {
+      "nombre": "ACTIVOS PRODUCTIVOS NETOS",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "A2": {
+      "nombre": "MOROSIDAD DE LA CARTERA TOTAL",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "A3": {
+      "nombre": "COBERTURA DE LA CARTERA PROBLEMÁTICA",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "A4": {
+      "nombre": "INTERMEDIACION FINANCIERA",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "M1": {
+      "nombre": "EFICIENCIA OPERATIVA",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "M2": {
+      "nombre": "GRADO DE ABSORCIÓN DEL MARGEN FINANCIERO NETO",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "M3": {
+      "nombre": "EFICIENCIA ADMINISTRATIVA DE PERSONAL",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "M4": {
+      "nombre": "COBERTURA DE PASIVOS CON COSTO",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "R1": {
+      "nombre": "ROE",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "R2": {
+      "nombre": "ROA",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "R3": {
+      "nombre": "ROE DE INTERMEDIACIÓN",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "R4": {
+      "nombre": "INTERMEDIACION FINANCIERA",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    },
+    "L1": {
+      "nombre": "LIQUIDEZ",
+      "interpretaciones": {
+        "1": "Desempeño excelente en este indicador, evidencia una posición financiera muy sólida.",
+        "2": "Buen desempeño, con aspectos leves a mejorar.",
+        "3": "Condición aceptable, pero requiere observación.",
+        "4": "Indicador con debilidad financiera importante.",
+        "5": "Desempeño deficiente, situación crítica en este aspecto."
+      }
+    }
+  },
+  "componentes": {
+    "C": {
+      "1": "El componente se encuentra en estado excelente, con fuerte respaldo financiero.",
+      "2": "Componente en buen estado, con pequeñas debilidades.",
+      "3": "Componente aceptable, debe monitorearse regularmente.",
+      "4": "Componente en condición débil, requiere atención.",
+      "5": "Componente crítico, situación financiera grave."
+    },
+    "A": {
+      "1": "El componente se encuentra en estado excelente, con fuerte respaldo financiero.",
+      "2": "Componente en buen estado, con pequeñas debilidades.",
+      "3": "Componente aceptable, debe monitorearse regularmente.",
+      "4": "Componente en condición débil, requiere atención.",
+      "5": "Componente crítico, situación financiera grave."
+    },
+    "M": {
+      "1": "El componente se encuentra en estado excelente, con fuerte respaldo financiero.",
+      "2": "Componente en buen estado, con pequeñas debilidades.",
+      "3": "Componente aceptable, debe monitorearse regularmente.",
+      "4": "Componente en condición débil, requiere atención.",
+      "5": "Componente crítico, situación financiera grave."
+    },
+    "E": {
+      "1": "El componente se encuentra en estado excelente, con fuerte respaldo financiero.",
+      "2": "Componente en buen estado, con pequeñas debilidades.",
+      "3": "Componente aceptable, debe monitorearse regularmente.",
+      "4": "Componente en condición débil, requiere atención.",
+      "5": "Componente crítico, situación financiera grave."
+    },
+    "L": {
+      "1": "El componente se encuentra en estado excelente, con fuerte respaldo financiero.",
+      "2": "Componente en buen estado, con pequeñas debilidades.",
+      "3": "Componente aceptable, debe monitorearse regularmente.",
+      "4": "Componente en condición débil, requiere atención.",
+      "5": "Componente crítico, situación financiera grave."
+    }
+  },
+  "camels_global": {
+    "AAA": "La situación de la institución financiera es muy fuerte y tiene una sobresaliente trayectoria de rentabilidad, lo cual se refleja en una excelente reputación en el medio, muy buen acceso a sus mercados naturales de dinero y claras perspectivas de estabilidad.",
+    "AA": "La institución es muy sólida financieramente, tiene buenos antecedentes de desempeño y no parece tener aspectos débiles que se destaquen. Su perfil general de riesgo, aunque bajo, no es tan favorable como el de las instituciones que se encuentran en la categoría más alta de calificación.",
+    "AA+": "La institución es muy sólida financieramente, tiene buenos antecedentes de desempeño y no parece tener aspectos débiles que se destaquen. Su perfil general de riesgo, aunque bajo, no es tan favorable como el de las instituciones que se encuentran en la categoría más alta de calificación. Se encuentra en el límite superior dentro de esta categoría, mostrando señales de mejora.",
+    "AA−": "La institución es muy sólida financieramente, tiene buenos antecedentes de desempeño y no parece tener aspectos débiles que se destaquen. Su perfil general de riesgo, aunque bajo, no es tan favorable como el de las instituciones que se encuentran en la categoría más alta de calificación. Se encuentra en el límite inferior dentro de esta categoría, con riesgo de bajar de nivel si no mejora.",
+    "A": "La institución es fuerte, tiene un sólido récord financiero y es bien recibida en sus mercados naturales de dinero. Es posible que existan algunos aspectos débiles, pero es de esperarse que cualquier desviación con respecto a los niveles históricos de desempeño de la entidad sea limitada y que se superará rápidamente.",
+    "A+": "La institución es fuerte, tiene un sólido récord financiero y es bien recibida en sus mercados naturales de dinero. Es posible que existan algunos aspectos débiles, pero es de esperarse que cualquier desviación con respecto a los niveles históricos de desempeño de la entidad sea limitada y que se superará rápidamente. Se encuentra en el límite superior dentro de esta categoría, mostrando señales de mejora.",
+    "A−": "La institución es fuerte, tiene un sólido récord financiero y es bien recibida en sus mercados naturales de dinero. Es posible que existan algunos aspectos débiles, pero es de esperarse que cualquier desviación con respecto a los niveles históricos de desempeño de la entidad sea limitada y que se superará rápidamente. Se encuentra en el límite inferior dentro de esta categoría, con riesgo de bajar de nivel si no mejora.",
+    "BBB": "Se considera que claramente esta institución tiene buen crédito. Aunque son evidentes algunos obstáculos menores, éstos no son serios y/o son perfectamente manejables a corto plazo.",
+    "BBB+": "Se considera que claramente esta institución tiene buen crédito. Aunque son evidentes algunos obstáculos menores, éstos no son serios y/o son perfectamente manejables a corto plazo. Se encuentra en el límite superior dentro de esta categoría, mostrando señales de mejora.",
+    "BBB−": "Se considera que claramente esta institución tiene buen crédito. Aunque son evidentes algunos obstáculos menores, éstos no son serios y/o son perfectamente manejables a corto plazo. Se encuentra en el límite inferior dentro de esta categoría, con riesgo de bajar de nivel si no mejora.",
+    "BB": "La institución goza de un buen crédito en el mercado, sin deficiencias serias, aunque las cifras financieras revelan por lo menos un área fundamental de preocupación que le impide obtener una calificación mayor.",
+    "BB+": "La institución goza de un buen crédito en el mercado, sin deficiencias serias, aunque las cifras financieras revelan por lo menos un área fundamental de preocupación que le impide obtener una calificación mayor. Se encuentra en el límite superior dentro de esta categoría, mostrando señales de mejora.",
+    "BB−": "La institución goza de un buen crédito en el mercado, sin deficiencias serias, aunque las cifras financieras revelan por lo menos un área fundamental de preocupación que le impide obtener una calificación mayor. Se encuentra en el límite inferior dentro de esta categoría, con riesgo de bajar de nivel si no mejora.",
+    "B": "Esta escala aún es considerada como normal, la organización presenta ciertas desviaciones significativas.",
+    "B+": "Esta escala aún es considerada como normal, la organización presenta ciertas desviaciones significativas. Se encuentra en el límite superior dentro de esta categoría, mostrando señales de mejora.",
+    "B−": "Esta escala aún es considerada como normal, la organización presenta ciertas desviaciones significativas. Se encuentra en el límite inferior dentro de esta categoría, con riesgo de bajar de nivel si no mejora.",
+    "C": "Las cifras financieras de la institución sugieren obvias deficiencias, muy probablemente relacionadas con la calidad de los activos y/o de una mala estructuración del balance. Existe una dudosa capacidad para soportar problemas inesperados adicionales.",
+    "D": "La institución tiene considerables deficiencias que probablemente incluyen dificultades de fondeo o de liquidez. Existe un alto nivel de incertidumbre sobre si esta institución podrá afrontar problemas adicionales.",
+    "E": "La institución afronta problemas muy serios y por lo tanto existe duda sobre si podrá continuar siendo viable sin alguna forma de ayuda externa."
+  }
+}
